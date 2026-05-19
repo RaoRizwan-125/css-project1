@@ -1,0 +1,34 @@
+#box{
+    background-color: black;
+    height: 60px;
+}
+
+a{
+    margin-right: 330px;
+    color: aliceblue;
+}
+#dox {background-color: aliceblue;
+    height: 600px;
+}
+#rox {background-color: gold;
+
+}
+body{
+    background-color: rgb(80, 8, 167)
+}
+b{
+    margin-right: 450px;;
+
+}
+input{
+    margin-top: 10px;
+    margin-bottom:10px ;
+    margin-right:330px ;
+}
+#Next{
+    height:30px;
+    width: 120px;
+    background-color: rgb(37, 37, 190);
+    margin-left: 20px;
+    border-radius: 20%;
+}
